@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Evaluare Peer-to-Peer</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+
+    <h1>Evaluare Proiecte</h1>
+
+    <nav>
+      <a href="index.html">Acasă</a>
+      <a href="projects.html">Proiecte</a>
+      <a href="results.html">Rezultate</a>
+    </nav>
+
+  </div>
+</header>
+
+<section class="container">
+
+  <form id="reviewForm" class="review-form">
+
+    <h2>Completează evaluarea</h2>
+
+    <label>Numele evaluatorului</label>
+    <input type="text" required>
+
+    <label>Proiect evaluat</label>
+
+    <select required>
+      <option>Portofoliu Digital</option>
+      <option>Website Educațional</option>
+      <option>Mini Joc Browser</option>
+    </select>
+
+    <label>Claritatea mesajului</label>
+    <input type="range" min="1" max="10">
+
+    <label>Design vizual</label>
+    <input type="range" min="1" max="10">
+
+    <label>Structură și navigare</label>
+    <input type="range" min="1" max="10">
+
+    <label>Calitate tehnică</label>
+    <input type="range" min="1" max="10">
+
+    <label>Originalitate</label>
+    <input type="range" min="1" max="10">
+
+    <label>Feedback constructiv</label>
+
+    <textarea rows="6" required></textarea>
+
+    <button class="btn" type="submit">
+      Trimite evaluarea
+    </button>
+
+  </form>
+
+  <div id="message"></div>
+
+</section>
+
+<footer>
+  <div class="container">
+    <p>Portal Proiecte Web Marinciuc</p>
+  </div>
+</footer>
+
+<script src="js/review.js"></script>
+
+</body>
+</html>
